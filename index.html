@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EzAssign - Learn & Master UK Assignments Yourself | Academic Writing Coach</title>
+    <meta name="description" content="EzAssign: Your UK Assignment Coach. Learn to write plagiarism-free assignments yourself. No writers, just expert guidance. WhatsApp +91-9256466594">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+        /* Header */
+        header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 1rem 0; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.8rem; font-weight: 700; }
+        .nav-links { display: flex; list-style: none; gap: 2rem; }
+        .nav-links a { color: white; text-decoration: none; font-weight: 500; transition: opacity 0.3s; }
+        .nav-links a:hover { opacity: 0.8; }
+        .cta-buttons { display: flex; gap: 1rem; }
+        .btn { padding: 12px 24px; border: none; border-radius: 50px; font-weight: 600; text-decoration: none; transition: all 0.3s; cursor: pointer; }
+        .btn-whatsapp { background: #25D366; color: white; }
+        .btn-email { background: #6C757D; color: white; }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); padding: 120px 0 80px; text-align: center; }
+        .hero h1 { font-size: 3.5rem; font-weight: 700; margin-bottom: 1.5rem; color: #2c3e50; }
+        .hero p { font-size: 1.3rem; margin-bottom: 2rem; color: #555; max-width: 800px; margin-left: auto; margin-right: auto; }
+        .hero-buttons { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+        .hero-buttons .btn { font-size: 1.1rem; padding: 16px 32px; }
+
+        /* Process Section */
+        .process { padding: 80px 0; background: white; }
+        .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 3rem; color: #2c3e50; }
+        .process-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 3rem; }
+        .process-step { text-align: center; padding: 2rem; background: #f8f9fa; border-radius: 20px; transition: transform 0.3s; position: relative; }
+        .process-step:hover { transform: translateY(-10px); }
+        .process-step i { font-size: 3rem; color: #667eea; margin-bottom: 1.5rem; }
+        .process-step h3 { font-size: 1.5rem; margin-bottom: 1rem; color: #2c3e50; }
+        .process-step p { color: #666; margin-bottom: 1.5rem; }
+
+        /* Features Section */
+        .features { padding: 80px 0; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .feature-card { background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 15px; text-align: center; backdrop-filter: blur(10px); }
+        .feature-card i { font-size: 2.5rem; margin-bottom: 1rem; }
+
+        /* CTA Section */
+        .cta-section { padding: 80px 0; background: #2c3e50; color: white; text-align: center; }
+        .cta-section h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+        .cta-buttons { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 2rem; }
+
+        /* Footer */
+        footer { background: #1a1a1a; color: #ccc; padding: 40px 0 20px; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        .footer-section h3 { color: white; margin-bottom: 1rem; font-size: 1.2rem; }
+        .footer-section a { color: #ccc; text-decoration: none; display: block; margin-bottom: 0.5rem; transition: color 0.3s; }
+        .footer-section a:hover { color: #667eea; }
+        .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid #333; color: #666; }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero h1 { font-size: 2.5rem; }
+            .hero-buttons { flex-direction: column; align-items: center; }
+            .btn { width: 100%; max-width: 300px; }
+        }
+
+        /* WhatsApp Float Button */
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 40px; right: 40px; background: #25D366; color: white; border-radius: 50px; text-align: center; font-size: 30px; box-shadow: 2px 2px 3px #999; z-index: 100; animation: bounce 2s infinite; transition: all 0.3s; }
+        .whatsapp-float:hover { background: #128C7E; transform: scale(1.1); }
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% { transform: translateY(0); } 40% { transform: translateY(-10px); } 60% { transform: translateY(-5px); } }
+
+        /* Scroll to top */
+        .scroll-top { position: fixed; width: 50px; height: 50px; bottom: 100px; right: 40px; background: #667eea; color: white; border-radius: 50px; text-align: center; font-size: 20px; cursor: pointer; display: none; z-index: 99; transition: all 0.3s; }
+        .scroll-top:hover { background: #5a6fd8; transform: scale(1.1); }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <div class="logo">EzAssign</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#process">How It Works</a></li>
+                <li><a href="#features">Why EzAssign</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cta-buttons">
+                <a href="https://wa.me/919256466594" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Now</a>
+                <a href="mailto:ezassignglobal@gmail.com" class="btn btn-email"><i class="fas fa-envelope"></i> Mail Now</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Master UK Assignments Yourself</h1>
+            <p>Learn academic writing from UK experts. No assignment writers. Just powerful coaching to create plagiarism-free work you can proudly submit.</p>
+            <div class="hero-buttons">
+                <a href="https://wa.me/919256466594" class="btn btn-whatsapp" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Now</a>
+                <a href="mailto:ezassignglobal@gmail.com" class="btn btn-email"><i class="fas fa-envelope"></i> Mail Now</a>
+                <a href="#process" class="btn" style="background: #f39c12; color: white;">Start Learning</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <h2 class="section-title">Learn & Create Your Perfect Assignment</h2>
+            <div class="process-grid">
+                <div class="process-step">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Submit Your Requirements</h3>
+                    <p>Share task details via our secure form. We analyze your rubrics to create your perfect learning roadmap.</p>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="https://wa.me/919256466594" class="btn btn-whatsapp" target="_blank" style="font-size: 0.9rem; padding: 10px 20px;">WhatsApp Now</a>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <i class="fas fa-user-graduate"></i>
+                    <h3>Secure Your Coach</h3>
+                    <p>Get transparent guidance plan. Learn through our encrypted coaching sessions. Your dedicated mentor begins immediately.</p>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="mailto:ezassignglobal@gmail.com" class="btn btn-email" style="font-size: 0.9rem; padding: 10px 20px;">Mail Now</a>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>Master & Submit</h3>
+                    <p>Receive your high-quality skills before deadline. Review your work, perfect it, and submit with total confidence.</p>
+                    <div style="margin-top: 1.5rem;">
+                        <a href="https://wa.me/919256466594" class="btn btn-whatsapp" target="_blank" style="font-size: 0.9rem; padding: 10px 20px;">WhatsApp Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Why Choose EzAssign Coaching?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>100% Plagiarism Free</h3>
+                    <p>Learn to create original work that passes all checks</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Skill Development</h3>
+                    <p>Master academic writing for lifelong success</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-flag"></i>
+                    <h3>UK Standards</h3>
+                    <p>Perfect for UK universities & marking criteria</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Fast Results</h3>
+                    <p>Quick coaching with immediate improvements</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Master Your Assignments?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">Start your journey to academic excellence today</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/919256466594" class="btn btn-whatsapp" target="_blank" style="font-size: 1.2rem; padding: 18px 36px;"><i class="fab fa-whatsapp"></i> WhatsApp Now</a>
+                <a href="mailto:ezassignglobal@gmail.com" class="btn btn-email" style="font-size: 1.2rem; padding: 18px 36px;"><i class="fas fa-envelope"></i> Mail Now</a>
+                <a href="https://wa.me/919256466594?text=I%20want%20to%20learn%20UK%20assignment%20writing" class="btn" style="background: #f39c12; color: white; font-size: 1.2rem; padding: 18px 36px;">Order Coaching Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EzAssign</h3>
+                    <p>Your UK Assignment Coach. Learn to write, don't get written for.</p>
+                    <div style="margin-top: 1rem;">
+                        <a href="https://wa.me/919256466594" style="color: #25D366; font-weight: 600;"><i class="fab fa-whatsapp"></i> +91-92564 66594</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#home">Home</a>
+                    <a href="#process">How It Works</a>
+                    <a href="#features">Our Method</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Get Help Now</h3>
+                    <a href="https://wa.me/919256466594" target="_blank">WhatsApp Support</a>
+                    <a href="mailto:ezassignglobal@gmail.com">Email Support</a>
+                    <a href="tel:+919256466594">Call Now</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="https://wa.me/919256466594" target="_blank" style="font-size: 1.5rem;"><i class="fab fa-whatsapp"></i></a>
+                        <a href="mailto:ezassignglobal@gmail.com" style="font-size: 1.5rem;"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EzAssign. Learn to write plagiarism-free UK assignments yourself. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919256466594?text=Hi%20EzAssign%2C%20I%20need%20help%20learning%20UK%20assignment%20writing" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Scroll to top functionality
+        window.onscroll = function() {
+            const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
+            document.querySelector('.scroll-top').style.display = scrollTop > 300 ? 'block' : 'none';
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Header background on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(102, 126, 234, 0.95)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.background = 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)';
+                header.style.backdropFilter = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
